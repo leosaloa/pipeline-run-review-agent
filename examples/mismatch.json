@@ -1,0 +1,8 @@
+{
+  "schema": "run/v1",
+  "run_id": "demo-mismatch",
+  "orchestrator": "SUCCEEDED",
+  "validation": "PASS",
+  "input_rows": 24,
+  "output_rows": 23
+}

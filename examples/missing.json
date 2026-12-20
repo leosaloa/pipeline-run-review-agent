@@ -1,0 +1,7 @@
+{
+  "schema": "run/v1",
+  "run_id": "demo-missing",
+  "orchestrator": "SUCCEEDED",
+  "validation": "PASS",
+  "input_rows": 24
+}

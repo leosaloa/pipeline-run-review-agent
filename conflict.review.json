@@ -1,0 +1,20 @@
+{
+  "schema": "review/v1",
+  "outcome": "FAILED",
+  "evidence": {
+    "run_id": "demo-conflict",
+    "orchestrator": "SUCCEEDED",
+    "validation": "FAILED",
+    "input_rows": 24,
+    "output_rows": 24
+  },
+  "missing": [],
+  "findings": [
+    "validation_failed",
+    "success_conflict"
+  ],
+  "recommendations": [
+    "Read the failed validation checks.",
+    "Compare the completion record with the output checks."
+  ]
+}
